@@ -124,7 +124,7 @@ ROLES = {
 normalise = lambda value: " ".join(value.replace("’", "'").casefold().split())
 ROLE_BY_VALUE = {normalise(v): key for key, values in ROLES.items() for v in values}
 # Order of the roles in the home page preview; roles not listed come last.
-PREVIEW_ORDER = ["head_of_institution", "researcher", "teacher_researcher", "teacher", "phd", "student", "engineer"]
+PREVIEW_ORDER = ["head_of_institution", "researcher", "teacher_researcher", "teacher", "phd", "student", "engineer", "staff"]
 
 
 def preview_rank(s: dict) -> tuple[bool, int]:
