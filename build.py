@@ -117,6 +117,7 @@ ROLES = {
     "teacher_researcher": ["Enseignant·e-chercheur·euse", "Teacher-researcher", "Faculty member"],
     "teacher": ["Enseignant·e", "Teacher", "Enseignant·e (hors recherche)", "Teacher (non-research)"],
     "engineer": ["Ingénieur·e", "Engineer"],
+    "staff": ["Personnel administratif ou technique", "Administrative or technical staff"],
     "head_of_institution": ["Chef·fe d'établissement", "Directeur·ice d'établissement", "Head of institution"],
     "other": ["Autre", "Other"],
 }
